@@ -45,8 +45,8 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+### Name:Vishnu S
+### Register Number:26019296
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
